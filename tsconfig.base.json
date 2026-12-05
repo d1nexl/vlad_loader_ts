@@ -1,0 +1,22 @@
+{
+  // Базові налаштування. Їх успадковують tsconfig.json у корені (shared)
+  // і в src/client та src/server.
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2020"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+
+    // JS-файли створює esbuild, tsc тільки перевіряє типи
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+
+    // Типи нативів підключає кожна сторона окремо
+    "types": []
+  }
+}
